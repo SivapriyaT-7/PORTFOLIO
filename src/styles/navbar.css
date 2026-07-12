@@ -1,0 +1,244 @@
+/* ========================= */
+
+.navbar{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+
+    background:#16375d;
+
+    color:white;
+
+    z-index:1000;
+
+    box-shadow:0 5px 25px rgba(0,0,0,.18);
+
+}
+
+/* ========================= */
+
+.navbar-top{
+
+    max-width:1350px;
+
+    margin:auto;
+
+    padding:11px 40px 8px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+/* ========================= */
+
+.brand h2{
+
+    margin:0;
+
+    font-size:2rem;
+
+    font-weight:700;
+
+    color:white;
+    margin-left:100px;
+
+}
+
+.brand p{
+
+    margin-top:6px;
+
+    color:#dbeafe;
+
+    font-size:1rem;
+    margin-left:100px;
+
+}
+
+/* ========================= */
+
+.contact-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+    margin-right:10px;
+}
+
+.contact-info div{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    font-size:1rem;
+    margin-right:10px;
+
+}
+
+.contact-info svg{
+
+    color:#3b82f6;
+
+}
+
+/* ========================= */
+
+.navbar-bottom{
+
+    max-width:1350px;
+
+    margin:auto;
+
+    padding:0 40px 12px;
+
+}
+
+/* ========================= */
+
+.nav-links{
+
+    display:flex;
+     align-items:center;
+
+    gap:45px;
+
+    list-style:none;
+
+    margin:0;
+    
+
+    padding:0;
+    margin-left:100px;
+}
+
+.nav-links li a{
+
+    text-decoration:none;
+
+    color:white;
+
+    font-size:1.15rem;
+
+    font-weight:600;
+
+    position:relative;
+
+    transition:.3s;
+
+}
+
+.nav-links li a:hover{
+
+    color:#60a5fa;
+
+}
+
+.nav-links li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-10px;
+
+    width:0;
+
+    height:4px;
+
+    border-radius:20px;
+
+    background:#3b82f6;
+
+    transition:.35s;
+
+}
+
+.nav-links li a:hover::after{
+
+    width:100%;
+
+}
+
+/* ========================= */
+
+.menu-icon{
+
+    display:none;
+
+    font-size:1.8rem;
+
+    cursor:pointer;
+
+}
+
+/* ========================= */
+
+@media(max-width:1000px){
+
+.navbar-top{
+
+    flex-direction:column;
+
+    gap:15px;
+
+}
+
+.contact-info{
+
+    align-items:center;
+
+}
+
+.menu-icon{
+
+    display:block;
+
+    color:white;
+
+}
+
+.nav-links{
+
+    display:none;
+
+    flex-direction:column;
+
+    background:#16375d;
+
+    margin-top:20px;
+
+    gap:22px;
+
+}
+
+.nav-links.active{
+
+    display:flex;
+
+}
+
+}
+
+/* Smooth Scroll */
+
+html{
+
+    scroll-behavior:smooth;
+
+}

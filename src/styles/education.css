@@ -1,0 +1,267 @@
+.education{
+    padding:10px 8%;
+    background:transparent;
+}
+
+.education h2{
+
+    text-align:center;
+
+    font-size:2.8rem;
+
+    margin-bottom:15px;
+
+    background:linear-gradient(90deg,#2563eb,#06b6d4);
+
+    background-clip:text;
+    -webkit-background-clip:text;
+
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+
+}
+
+.education-subtitle{
+
+    max-width:700px;
+
+    margin:0 auto 60px;
+
+    text-align:center;
+
+    color:#64748b;
+
+    line-height:1.8;
+
+}
+
+.timeline{
+
+    position:relative;
+
+    max-width:950px;
+
+    margin:auto;
+
+}
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:38px;
+
+    top:0;
+
+    width:4px;
+
+    height:100%;
+
+    border-radius:20px;
+
+    background:linear-gradient(
+    180deg,
+    #2563eb,
+    #60a5fa);
+
+}
+
+.timeline-item{
+
+    display:flex;
+
+    gap:30px;
+
+    margin-bottom:45px;
+
+    align-items:flex-start;
+
+}
+
+.timeline-icon{
+
+    width:76px;
+
+    height:76px;
+
+    border-radius:20px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #2563eb,
+    #60a5fa);
+
+    color:white;
+
+    font-size:32px;
+
+    flex-shrink:0;
+
+    transition:.4s;
+
+    z-index:2;
+
+}
+
+.timeline-item:hover .timeline-icon{
+
+    transform:rotate(10deg) scale(1.1);
+
+}
+
+.timeline-content{
+
+    width:100%;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(18px);
+
+    padding:28px;
+
+    border-radius:22px;
+
+    border:1px solid rgba(37,99,235,.08);
+
+    box-shadow:0 15px 40px rgba(37,99,235,.10);
+
+    transition:.4s;
+
+    position:relative;
+
+}
+
+.timeline-content::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    top:0;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(
+    90deg,
+    #2563eb,
+    #60a5fa);
+
+    transform:scaleX(0);
+
+    transition:.4s;
+
+    transform-origin:left;
+
+}
+
+.timeline-content:hover::before{
+
+    transform:scaleX(1);
+
+}
+
+.timeline-content:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 55px rgba(37,99,235,.18);
+
+}
+
+.year{
+
+    display:inline-block;
+
+    background:#dbeafe;
+
+    color:#2563eb;
+
+    padding:8px 16px;
+
+    border-radius:30px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+    margin-bottom:15px;
+
+}
+
+.timeline-content h3{
+
+    color:#0f172a;
+
+    font-size:1.3rem;
+
+    margin-bottom:10px;
+
+}
+
+.timeline-content h4{
+
+    color:#2563eb;
+
+    margin-bottom:12px;
+
+    font-weight:600;
+
+}
+
+.timeline-content p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+}
+
+@media(max-width:768px){
+
+.education{
+
+    padding:80px 6%;
+
+}
+
+.education h2{
+
+    font-size:2.3rem;
+
+}
+
+.timeline::before{
+
+    display:none;
+
+}
+
+.timeline-item{
+
+    flex-direction:column;
+
+    align-items:center;
+
+    text-align:center;
+
+}
+
+.timeline-content{
+
+    width:100%;
+
+}
+
+}

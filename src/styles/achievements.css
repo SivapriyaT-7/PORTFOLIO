@@ -1,0 +1,187 @@
+.achievements{
+    padding:10px 8%;
+    background:transparent;
+}
+
+.achievements h2{
+
+    text-align:center;
+
+    font-size:2.8rem;
+
+    margin-bottom:15px;
+
+    background:linear-gradient(90deg,#2563eb,#06b6d4);
+
+    background-clip:text;
+    -webkit-background-clip:text;
+
+    color:transparent;
+    -webkit-text-fill-color:transparent;
+
+}
+
+.achievement-subtitle{
+
+    max-width:700px;
+
+    margin:0 auto 60px;
+
+    text-align:center;
+
+    color:#64748b;
+
+    line-height:1.8;
+
+}
+
+.achievement-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(330px,1fr));
+
+    gap:30px;
+
+}
+
+.achievement-card{
+
+    position:relative;
+
+    overflow:hidden;
+
+    background:rgba(255,255,255,.75);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:24px;
+
+    padding:35px;
+
+    text-align:center;
+
+    border:1px solid rgba(37,99,235,.08);
+
+    box-shadow:0 15px 40px rgba(37,99,235,.10);
+
+    transition:.45s;
+
+}
+
+.achievement-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:5px;
+
+    background:linear-gradient(
+        90deg,
+        #2563eb,
+        #3b82f6,
+        #06b6d4);
+
+    transition:.6s;
+
+}
+
+.achievement-card:hover::before{
+
+    left:0;
+
+}
+
+.achievement-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 25px 60px rgba(37,99,235,.18);
+
+}
+
+.achievement-icon{
+
+    width:80px;
+
+    height:80px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    border-radius:22px;
+
+    background:linear-gradient(
+        135deg,
+        #2563eb,
+        #60a5fa);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:34px;
+
+    transition:.4s;
+
+}
+
+.achievement-card:hover .achievement-icon{
+
+    transform:rotate(12deg) scale(1.1);
+
+}
+
+.achievement-card h3{
+
+    color:#0f172a;
+
+    font-size:1.3rem;
+
+    margin-bottom:18px;
+
+    line-height:1.5;
+
+}
+
+.achievement-card p{
+
+    color:#64748b;
+
+    line-height:1.8;
+
+}
+
+@media(max-width:768px){
+
+.achievements{
+
+    padding:80px 6%;
+
+}
+
+.achievements h2{
+
+    font-size:2.3rem;
+
+}
+
+.achievement-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+}
