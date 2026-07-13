@@ -38,7 +38,8 @@ function Hero() {
         <div className="hero-buttons">
 
           <a
-            href="/resume.pdf"
+            // href="/resume.pdf"
+            href={`${import.meta.env.BASE_URL}resume.pdf`}
             target="_blank"
             rel="noreferrer"
             className="btn primary-btn"
