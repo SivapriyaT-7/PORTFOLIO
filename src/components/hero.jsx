@@ -65,11 +65,16 @@ function Hero() {
 
         <div className="image-wrapper">
 
-          <img
+          {/* <img
             src="/profile.jpeg"
             alt="Sivapriya"
             className="profile-image"
-          />
+          /> */}
+          <img
+  src={`${import.meta.env.BASE_URL}profile.jpeg`}
+  alt="Sivapriya"
+  className="profile-image"
+/>
 
         </div>
 
